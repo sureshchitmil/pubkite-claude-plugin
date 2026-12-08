@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pubkite": {
+      "type": "http",
+      "url": "https://app.pubkite.com/mcp"
+    }
+  }
+}
