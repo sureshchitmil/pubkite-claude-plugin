@@ -12,7 +12,6 @@
   "repository": "https://github.com/sureshchitmil/pubkite-claude-plugin",
   "license": "MIT",
   "keywords": ["social media", "scheduling", "instagram", "linkedin", "facebook", "content calendar", "marketing", "analytics"],
-  "icon": "./assets/icon.png",
   "documentationUrl": "https://pubkite.com/ai-apps",
   "supportUrl": "https://pubkite.com/ai-apps#help",
   "privacyPolicyUrl": "https://pubkite.com/privacy",
