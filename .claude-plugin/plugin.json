@@ -4,12 +4,12 @@
   "version": "1.0.0",
   "description": "Plan, write, schedule and measure social media posts with Pubkite: see what's queued, draft captions in your brand voice, schedule to Instagram, LinkedIn, Facebook and more, and review analytics.",
   "author": {
-    "name": "Snap Technologies",
+    "name": "Pubkite",
     "email": "support@pubkite.com",
     "url": "https://pubkite.com"
   },
   "homepage": "https://pubkite.com/ai-apps",
-  "repository": "https://github.com/sureshchitmil/pubkite-claude-plugin",
+  "repository": "https://github.com/pubkite/pubkite-claude-plugin",
   "license": "MIT",
   "keywords": ["social media", "scheduling", "instagram", "linkedin", "facebook", "content calendar", "marketing", "analytics"],
   "documentationUrl": "https://pubkite.com/ai-apps",

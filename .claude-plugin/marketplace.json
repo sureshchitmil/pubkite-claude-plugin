@@ -2,7 +2,7 @@
   "name": "pubkite",
   "description": "The Pubkite plugin for Claude: plan, write, schedule and measure social media posts.",
   "owner": {
-    "name": "Snap Technologies",
+    "name": "Pubkite",
     "email": "support@pubkite.com"
   },
   "plugins": [

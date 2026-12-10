@@ -21,7 +21,7 @@ A Pubkite account with at least one workspace and a connected social channel. [S
 In Claude Code:
 
 ```
-/plugin marketplace add sureshchitmil/pubkite-claude-plugin
+/plugin marketplace add pubkite/pubkite-claude-plugin
 /plugin install pubkite@pubkite
 ```
 
