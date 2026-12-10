@@ -1,6 +1,6 @@
 ---
 name: schedule-post
-description: Write and schedule a social media post with Pubkite. Use when the user wants to post, publish or schedule something to Instagram, LinkedIn, Facebook, X, YouTube, Threads, TikTok, Pinterest or Google Business Profile through Pubkite.
+description: Write and schedule a social media post with Pubkite. Use when the user wants to post, publish or schedule something to Instagram, LinkedIn, Facebook, X, Threads, TikTok, Pinterest or Google Business Profile through Pubkite. YouTube is not available through AI apps.
 ---
 
 # Schedule a post with Pubkite
