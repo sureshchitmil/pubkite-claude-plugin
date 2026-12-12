@@ -1,7 +1,5 @@
 # Pubkite for Claude
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/sureshchitmil-pubkite-claude-plugin-7esfz2?v=aa995f772c07f1b838ebca9d074bd328)](https://m8ven.ai/mcp/sureshchitmil-pubkite-claude-plugin-7esfz2?s=readme)
-
 Plan, write, schedule and measure your social media posts from Claude with [Pubkite](https://pubkite.com).
 
 Ask Claude what's scheduled this week, have it write captions in your brand voice, plan a week of posts at your best times, schedule them to Instagram, LinkedIn, Facebook and other networks, and review how they performed.
